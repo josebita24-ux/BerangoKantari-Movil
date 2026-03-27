@@ -1,0 +1,26 @@
+body {
+  font-family: Arial;
+  max-width: 600px;
+  margin: auto;
+  padding: 20px;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+}
+
+li {
+  cursor: pointer;
+  padding: 5px;
+}
+
+li:hover {
+  background: #eee;
+}
+
+#detalle {
+  margin-top: 20px;
+  white-space: pre-wrap;
+}
